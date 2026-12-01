@@ -35,6 +35,5 @@ endif()
 
 # ------------------------------------------------------------------ plugin
 if(NSTH_BUILD_PLUGIN)
-    add_subdirectory(cmake/juce)
     include(cmake/Plugin.cmake)
 endif()
